@@ -14,7 +14,7 @@ We would like for the browser to store completed fields in a temporary form sess
 
 * If form has been submitted, a new form is instantiated
 
-* Button option to instantiate new form whenever user choose (pop up warning will ask whether user wants to remove previous session data)
+* Include a button to instantiate new form whenever the user chooses (pop up warning will ask whether user wants to remove previous session data)
 
 **PROS:** There are a lot of pages and fields; and this eliminates the risk of losing all the work if browser is accidentally closed
 
